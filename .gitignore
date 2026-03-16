@@ -1,0 +1,80 @@
+# ========================
+# Project-specific folders
+# ========================
+img/
+imgs/
+images/
+weights/
+save_weights/
+saved_weights/
+checkpoints/
+sahi_weights/
+logs/
+runs/
+output/
+outputs/
+results/
+
+# ========================
+# Nohup / process logs
+# ========================
+nohup.out
+*.log
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# Data files
+# ========================
+*.csv
+*.tsv
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.onnx
+*.mp4
+*.txt
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
